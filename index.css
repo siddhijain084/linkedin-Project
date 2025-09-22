@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navBar{
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    /* background-color: cyan; */
+}
+#linkedinLogoPart{
+    width: 20%;
+}
+#linkedinLogoPart img{
+    height: 120px;
+    position: absolute;
+    top: -10px;
+    left: 80px;
+}
+#linkedinIconPart{
+    width: 45%;
+    display: flex;
+    /* margin-left: 50px; */
+    /* background-color: red; */
+    justify-content: flex-end;
+    gap: 50px;
+    align-items: center;
+    font-size: 25px;
+    color: rgb(54, 53, 53);
+
+}
+#linkedinIconPart i:hover{
+    color: rgb(29, 29, 241);
+    transition: all 0.2s;
+
+}
+#linkedinSignin{
+    width: 20%;
+}
+#linkedinSignin{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 17px;
+    font-weight: bold;
+}
+#signin1{
+    text-decoration: none;
+}
+#signin2{
+    height: 40px;
+    width: 80px;
+    background-color: white;
+    text-decoration: none;
+    border: 2px solid rgb(121, 46, 187);
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: bold;
+}
+#signin2 a{
+    text-decoration: none;
+}
+.blue{
+    color: blue;
+    font-weight: bold;
+}
+.frontContent{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 28px;
+}
+#frontContentText{
+    margin-top: 40px;
+}
+#frontContentText h1{
+    color: rgb(126, 95, 17);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 42px;
+    word-spacing: 6px;
+}
+#frontContentText form{
+    margin-top: 17px;
+}
+#frontContentText form input{
+    height: 44px;
+    width: 390px;
+    margin-top: 10px;
+}
+#frontContentText form input::placeholder{
+    padding: 10px;
+    font-size: 14px;
+}
+#frontContentText p{
+    margin-top: 25px;
+    font-size: 14px;
+}
+#AandJ{
+    width: 390px;
+    height: 41px;
+    background-color: rgb(29, 29, 241);
+    color: white;
+    border: none;
+    border-radius: 43px;
+    font-size: 15px;
+    margin-top: 24px;
+}
+#AandJ:hover{
+    background-color: white;
+    color: rgb(29, 29, 241);
+    border: 2px solid rgb(29, 29, 241);
+    transition: all 0.4s;
+}
+#already{
+    text-align: center;
+    margin-left: -180px;
+}
+#frontContentImg img{
+    position: relative;
+    left: 130px;
+    height: 660px;
+} 
+.secondPart{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: -6px;
+    background-color: rgb(241 , 239, 235);
+    height: 250px;
+    align-items: center;
+}
+#secondPartText{
+    color: rgb(164, 109, 6);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+#secondPartDropDown{
+    display: block;
+}
+#secondPartDropDown select{
+    width: 360px;
+    height: 45px;
+    margin-top: 10px;
+    border: none;
+    font-size: 17px;
+    padding: 10px;
+}
+option{
+    padding-right: 20px;
+}
+.thirdPart{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 400px;
+    /* background-color: cyan; */
+}
+#thirdPartText{
+    margin-top:-180px;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+#thirdPartSearch{
+    margin-top: -30px;
+}
+#searchHeading{
+    line-height: 30px;
+    color: rgb(54, 53, 53);
+    font-size: 14px;
+}
+#thirdPartButtons{
+    margin-top: 7px;
+    height: 45px;
+    width: auto;
+    padding: 8px;
+    background-color: white;
+    border: 1px solid rgb(54, 53, 53);
+    border-radius: 30px;
+}
+#thirdPartButtons:hover{
+    border: none;
+    border-bottom: 2px solid rgb(54, 53, 53);
+    border-radius: 2px;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+}
+#thirdPartDropDown{
+    position: absolute;
+    margin-top: 260px;
+    margin-left: 270px;
+    background-color: white;
+    border: none;
+}
+.fourthPart{
+    height: 480px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(241 , 239, 235);
+}
+#fourthPartText{
+    margin-top: 140px;
+}
+#fourthPartText h1{
+    color: rgb(126, 95, 17);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 30px;
+    word-spacing: 6px;
+}
+#fourthPartText p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 20px;
+    word-spacing: 6px;
+}
+#fourthPartImg img{
+    height: 400px;
+    width: 400px;
+    margin-right: 100px;
+    margin-top: 40px;
+}
+.fifthPart{
+    margin-top: 100px;
+    margin-left: 100px;
+    display: flex;
+    height: 440px;
+}
+#iframe iframe{
+    height: 400px;
+    width: 500px;
+}
+#iframeText{
+    color: rgb(126, 95, 17);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 30px;
+    word-spacing: 6px;
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+}
+.lastPart{
+    display: flex;
+    background-color: rgb(241 , 239, 235);
+    height: 300px;
+    justify-content: space-evenly;
+}
+.lastListParent{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-evenly;
+    gap: 70px;
+}
+#lastPartLogo img{
+    height: 130px;
+    width: 130px;
+    /* background-color: pink; */
+    margin-left: -140px;
+}
+ul{
+    line-height: 27px;
+}
+ul li:hover{
+    color: blue;
+    border-bottom: 2px solid blue;
+    cursor: pointer;
+    transition: all 0.1s ease-in;
+}
+.commonListHead h3{
+    color: rgb(54, 53, 53);
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.1s ease-in;
+}
+.commonListHead h3:hover{
+    color: black;
+    border-bottom: 2px solid rgb(54, 53, 53);
+}
